@@ -8,7 +8,7 @@ The Settings page is dedicated to setup main parameters in the app. It is struct
 * Mails
 * BigQuery
 
-# General Settings
+## General Settings
 
 This section permits to setup the general settings
 
@@ -21,7 +21,7 @@ This section permits to setup the general settings
 * Section : The place to set the application section. It defines in which section the application will be grouped
 * Save : By clicking on this button, you can save the current changes added on this section
 
-# Metadata
+## Metadata
 
 This section permits to setup the metadata used in the application documents. Metadata are linked to document version. To add new metadata, these are the fields to be filled
 
@@ -51,8 +51,8 @@ Concerning the types :
 * Checkbox
 ![checkbox](https://github.com/anas3636/softydocs/blob/master/screens/settings/settings_metadata_checkbox.PNG)
 
-* Radio
-![radio](https://github.com/anas3636/softydocs/blob/master/screens/settings/settings_metadata_radio.PNG)
+* Radio Button
+![radiobutton](https://github.com/anas3636/softydocs/blob/master/screens/settings/settings_metadata_radio.PNG)
 
 * User picker
 ![userpicker](https://github.com/anas3636/softydocs/blob/master/screens/settings/settings_metadata_userpicker.PNG)
@@ -71,7 +71,7 @@ On the metadata list, you can :
 
 ![metadata](https://github.com/anas3636/softydocs/blob/master/screens/settings/settings_metadata.PNG)
 
-# Attribut
+## Attribut
 
 This section permits to setup the application attributes. Attributes are some general and static data such as countries names, cities, gender, ... They can have hierarchical dependencies such as country with city. To add new metadata, these are the fields to be filled
 
@@ -93,3 +93,22 @@ On the attributes list, you can :
 * Delete
 
 ![attribut](https://github.com/anas3636/softydocs/blob/master/screens/settings/settings_attribut.PNG)
+
+
+## Mails
+
+This section permits to setup the automatic mails that have to be sent
+
+![mails](https://github.com/anas3636/softydocs/blob/master/screens/settings/settings_mails.PNG)
+
+* Tabs : there are three (3) tabs : **new**, **approved**, **rejected**. They concern respectively mails sent for new pending approval, validation or rejection of version
+* Mail subject : It indicates the mail subject
+* Mail content : The place to set the mail content. There's possibility to inject variables in mail content by preceding the variable by **#** like this "_#land_"
+* Metadata checkboxes : It is possible to include a sum-up table of metadata in the mail to be sent, by checking the boxes corresponding to items we want to have in the table
+* Save : By clicking on this button, you can save the current changes added on this section
+
+## BigQuery
+
+This section permits to synchronize the database with a BigQuery instance
+
+![bigquery](https://github.com/anas3636/softydocs/blob/master/screens/settings/settings_bigquery.PNG)
