@@ -7,3 +7,13 @@ The Settings page is dedicated to setup main parameters in the app. It is struct
 * Attribut
 * Mails
 * BigQuery
+
+# General Settings
+
+This section permits to setup the general settings
+
+* General Settings
+* Metadata
+* Attribut
+* Mails
+* BigQuery
