@@ -24,7 +24,7 @@ By hitting **+** button, we can create a new item related to the current attribu
 
 By hitting the cloud-form button, we can import attributes values from a CSV file
 
-![attributesnew](https://github.com/anas3636/softydocs/blob/master/screens/attributes/attributes_new.PNG)
+![attributesimport](https://github.com/anas3636/softydocs/blob/master/screens/attributes/attributes_import.PNG)
 
 * Close : Close without saving
 * Save : Import values from file
