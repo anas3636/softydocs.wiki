@@ -8,7 +8,6 @@ On the top, we have a dropdown list of attributes already set in Settings. The t
 * Update an item
 * Delete an item
 
-***
 ## Adding an attribut
 
 By hitting **+** button, we can create a new item related to the current attribute selected
@@ -21,9 +20,8 @@ By hitting **+** button, we can create a new item related to the current attribu
 * Close : Close without saving
 * Save : Create a new item
 
-***
-
 ## Attributs mass Upload
+
 By hitting the cloud-form button, we can import attributes values from a CSV file
 
 ![attributesimport](https://github.com/anas3636/softydocs/blob/master/screens/attributes/attributes_import.PNG)
