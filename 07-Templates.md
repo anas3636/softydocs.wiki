@@ -3,7 +3,7 @@ Templates, as the name indicates, are files we can base on to produce others. Fo
 
 ![templates](https://github.com/anas3636/softydocs/blob/master/screens/templates/templates.PNG)
 
-Here, we have a list of templates created. The **+** permits to create another template
+Here, we have a list of templates created. The **+** button permits to create another template
 
 ![templatesnew](https://github.com/anas3636/softydocs/blob/master/screens/templates/templates_new.PNG)
 
