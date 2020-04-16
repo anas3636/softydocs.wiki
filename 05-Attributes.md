@@ -20,6 +20,18 @@ By hitting **+** button, we can create a new item related to the current attribu
 * Close : Close without saving
 * Save : Create a new item
 
+## Attribut an dependences
+
+Dependences are the soltion that has been implemented to resolve the hearchy issue in attributs.
+For Example let's say that :
+Your business is devided by Region then by Country then By City Then By Factory 
+* Start by creating this four attributs in **App Settings** (Region, Country, City, Factory) 
+* Country should depend on Region
+* City should depend on Country
+* Factory should depend on City
+* Then fill the Attributes 
+The result is the following :
+
 ## Attributs mass Upload
 
 By hitting the cloud-form button, we can import attributes values from a CSV file
